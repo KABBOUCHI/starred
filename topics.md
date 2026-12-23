@@ -5450,7 +5450,7 @@
 - [tailwindlabs/tailwindcss-playground](https://github.com/tailwindlabs/tailwindcss-playground) - 
 - [suntabu/Markdown-Renderer-For-UIWidgets](https://github.com/suntabu/Markdown-Renderer-For-UIWidgets) - 
 - [liangxiegame/UIWidgets-Tetris](https://github.com/liangxiegame/UIWidgets-Tetris) - teris for UIWidgets
-- [ch99q/xd-tailwindcss](https://github.com/ch99q/xd-tailwindcss) - 🌟 Just an awesome set of Tailwind CSS styles for Adobe XD 🕶️
+- [ristlow/xd-tailwindcss](https://github.com/ristlow/xd-tailwindcss) - 🌟 Just an awesome set of Tailwind CSS styles for Adobe XD 🕶️
 - [jakearchibald/svgomg](https://github.com/jakearchibald/svgomg) - Web GUI for SVGO
 - [vuejs/composition-api](https://github.com/vuejs/composition-api) - Composition API plugin for Vue 2
 - [phpvirtualbox/phpvirtualbox](https://github.com/phpvirtualbox/phpvirtualbox) - phpVirtualBox: A Web interface to manage and access VirtualBox machines

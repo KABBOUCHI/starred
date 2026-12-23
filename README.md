@@ -1328,7 +1328,7 @@
 - [utkarshkukreti/tailwind.run](https://github.com/utkarshkukreti/tailwind.run) - 
 - [chiraggude/awesome-laravel](https://github.com/chiraggude/awesome-laravel) - A curated list of bookmarks, packages, tutorials, videos and other cool resources from the Laravel ecosystem
 - [vuestorefront/vue-storefront](https://github.com/vuestorefront/vue-storefront) - Alokai is a Frontend as a Service solution that simplifies composable commerce. It connects all the technologies needed to build and deploy fast & scalable ecommerce frontends. It guides merchants to 
-- [ch99q/xd-tailwindcss](https://github.com/ch99q/xd-tailwindcss) - 🌟 Just an awesome set of Tailwind CSS styles for Adobe XD 🕶️
+- [ristlow/xd-tailwindcss](https://github.com/ristlow/xd-tailwindcss) - 🌟 Just an awesome set of Tailwind CSS styles for Adobe XD 🕶️
 - [nuxt/awesome](https://github.com/nuxt/awesome) - A curated list of awesome things related to Nuxt.js
 - [vuepress/awesome-vuepress](https://github.com/vuepress/awesome-vuepress) - 🎉 A curated list of awesome things related to VuePress
 - [jpmurray/awesome-spark](https://github.com/jpmurray/awesome-spark) - Curated list of Laravel Spark ressources
@@ -2983,7 +2983,7 @@
 - [denoland/wasmbuild](https://github.com/denoland/wasmbuild) - Build tool to use Rust code in Deno and the browser.
 - [zed-extensions/material-icon-theme](https://github.com/zed-extensions/material-icon-theme) - Material Design icons for Zed
 - [adonisjs/cache](https://github.com/adonisjs/cache) - Cache module for AdonisJS. Supports Redis, Databases, File and in-memory drivers
-- [antfu/node-modules-inspector](https://github.com/antfu/node-modules-inspector) - Interactive UI for local node modules inspection
+- [made-in-common/node-modules-inspector](https://github.com/made-in-common/node-modules-inspector) - Interactive UI for local node modules inspection
 - [Hexagon/croner](https://github.com/Hexagon/croner) - Trigger functions or evaluate cron expressions in JavaScript or TypeScript. No dependencies. Most features. Node. Deno. Bun. Browser.
 - [codemirror/view](https://github.com/codemirror/view) - DOM view component for the CodeMirror code editor
 - [unjs/capnp-es](https://github.com/unjs/capnp-es) - 🔥 TypeScript implementation of the Cap'n Proto serialization.

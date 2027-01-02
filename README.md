@@ -2908,7 +2908,7 @@
 - [emdash-cms/emdash](https://github.com/emdash-cms/emdash) - EmDash is a full-stack TypeScript CMS based on Astro; the spiritual successor to WordPress
 - [lynx-community/vue-lynx](https://github.com/lynx-community/vue-lynx) - Vue on Lynx
 - [vercel-labs/portless](https://github.com/vercel-labs/portless) - Replace port numbers with stable, named local URLs. For humans and agents.
-- [rohanprasadofficial/localflare](https://github.com/rohanprasadofficial/localflare) - local cloudflare
+- [rohanprasadofficial/localflare](https://github.com/rohanprasadofficial/localflare) - Local development and testing for Cloudflare Workers. Inspect D1, KV, R2, Durable Objects and Queues in Localflare Studio.
 - [voidzero-dev/vite-plus](https://github.com/voidzero-dev/vite-plus) - The unified toolchain and entry point for web development.
 - [vercel-labs/json-render](https://github.com/vercel-labs/json-render) - The Generative UI framework
 - [adonisjs/queue](https://github.com/adonisjs/queue) - Queue system for AdonisJS applications. Process background jobs with support for multiple drivers (Redis, Database), job retries, scheduling, and more.
@@ -3325,7 +3325,7 @@
 - [nuxt/movies](https://github.com/nuxt/movies) - 🍿 A TMDB client built with Nuxt
 - [shuding/yoga-wasm-web](https://github.com/shuding/yoga-wasm-web) - WASM build of Yoga, targeting the web worker runtime.
 - [nuxt-modules/turnstile](https://github.com/nuxt-modules/turnstile) - 🔥 Cloudflare Turnstile integration for Nuxt
-- [ExEr7um/vue3-vscode-snippets](https://github.com/ExEr7um/vue3-vscode-snippets) - Vue 3 snippets for VS Code
+- [ExEr7um/vue3-vscode-snippets](https://github.com/ExEr7um/vue3-vscode-snippets) - 100+ snippets for Vue 3, Vue Router, Pinia, Nuxt, Vitest and Histoire.
 - [openchainxyz/ethereum-transaction-viewer-frontend](https://github.com/openchainxyz/ethereum-transaction-viewer-frontend) - Frontend for https://tx.eth.samczsun.com/
 - [vercel/satori](https://github.com/vercel/satori) - Enlightened library to convert HTML and CSS to SVG
 - [nozomuikuta/h3-cors](https://github.com/nozomuikuta/h3-cors) - h3-native CORS event handler
